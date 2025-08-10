@@ -1,0 +1,115 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+body{
+    background-image: url(todo\ pic.jpg);
+    background-size: cover;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+.container{
+    
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+.input-container{
+
+margin: 20px 0px 20px 0px;
+padding: 10px;
+width: 100%;
+max-width: 500px;
+text-align: center;
+}
+.input-container h1{
+    font-size: 40px;
+    margin-bottom: 15px;
+    color: #db3c63;
+    padding: 10px;
+    border-radius: 20px;
+    font-style: italic;
+    font-weight: bold;
+    
+}
+
+#writeTodo{
+    font-size: 20px; 
+    padding: 15px;
+    width: 70%;
+    border-radius: 10px;
+    background-color: #DCABDF;
+    border: none;
+    outline: none;
+   
+    
+}
+#addBtn{
+    font-size: 20px;
+    padding: 14px;
+    margin-left: 10px;
+    border-radius: 10px;
+    background-color: #D1345B;
+    color: white;
+    border: none;
+    cursor: pointer;
+
+}
+#addBtn:hover{
+    background-color: #ee577d;
+}
+
+ul{
+    /* display: flex;
+    flex-direction: column; */
+    /* align-items: center; justify-content: center; */
+    
+    list-style: none;
+    width: 100%;
+    max-width: 450px;
+    
+}
+.dltBtn{
+    padding: 5px;
+    border-radius: 5px;
+    border: none;
+    color: white;
+    background-color: #db3c63;
+    cursor: pointer;
+    margin: 0px 0px 0px 3px;
+}
+.dltBtn:hover{
+    background-color:#db768f ;
+}
+.editBtn{
+    padding: 5px;
+    border-radius: 5px;
+    border: none;
+    color: white;
+    background-color: #db3c63;
+    cursor: pointer;
+}
+.editBtn:hover{
+    background-color: #db768f;
+}
+
+ul li{
+    margin: 7px 0px 7px 0px;
+    border: 1px solid black;
+    padding: 10px;
+    font-size: 22px;
+    border-radius: 8px;
+    cursor: pointer;
+    background-color:#DCABDF;
+    color: black;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+ul li:hover{
+    background-color: #e6b7e7;
+}
+ul li p{
+    flex-grow: 1;
+}
